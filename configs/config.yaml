@@ -1,0 +1,20 @@
+defaults:
+  - _self_
+  - model: resnet50 # must be specified by user in command line
+  # - override hydra/job_logging: disabled # prevents .log generation
+
+model_params:
+  num_classes: 7
+
+epochs: 100
+patience: 10
+batch_size: 32
+learning_rate: 0.001
+weight_decay: 0.01
+
+seed: 42
+
+hydra:
+  run:
+    dir: runs/${now:%Y-%m-%d_%H-%M-%S} # use if you want to save runs
+    # dir: .                             # use if you don't want to save runs

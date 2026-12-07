@@ -1,3 +1,4 @@
+torchvision
 scikit-learn
 numpy
 
