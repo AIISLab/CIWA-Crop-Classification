@@ -1,2 +1,14 @@
-data/
+outputs/
+checkpoints/
+*.pt
+
+# environment
 .venv/
+
+# pycache
+*.pyc
+
+# hydra
+.hydra/
+runs/
+multirun/
