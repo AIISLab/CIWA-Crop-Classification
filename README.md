@@ -65,3 +65,16 @@ data/
 └── tomato  
     └── ...
 ```
+
+## Training and Testing models:
+
+Train the model with:
+```bash
+python train.py model=resnet50 batch_size=32 learning_rate=0.001 weight_decay=0.01
+```
+
+Evaluate the model with: 
+
+```bash
+python evaluate.py model=resnet50
+```
