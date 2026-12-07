@@ -67,7 +67,7 @@ data/
 ```
 
 ## Training and Testing models:
-Default parameters for training and testing are in `configs/configs.yaml`. Manual overrides can be done on the command line with `parameter=value` after scripts (see examples below). 
+Default parameters for training and testing are in `configs/config.yaml`. Manual overrides can be done on the command line with `parameter=value` after scripts (see examples below). 
 
 Train the model with:
 ```bash
