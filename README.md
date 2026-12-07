@@ -2,6 +2,29 @@
 
 *This repository is built and tested with python 3.12*
 
+## Dataset Requirements: 
+The dataset should be structured as follows. Under the root data directory, there is one folder for each crop class. For each crop, there are subfolders with test, train, and validation splits. Images can be `.jpg`, `.jpeg`, or `.png`.
+
+```
+data/  
+├── almond  
+│   ├── test  
+│   ├── train  
+│   └── valid  
+├── citrus  
+│   └── ...
+├── fig  
+│   └── ...    
+├── grape  
+│   └── ...  
+├── pistachio  
+│   └── ...
+├── prunuspersica  
+│   └── ...  
+└── tomato  
+    └── ...
+```
+
 ### 1. Clone and enter the project
 
 ```bash
